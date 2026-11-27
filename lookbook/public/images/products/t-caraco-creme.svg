@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Caraco en soie Crème">
+<defs><linearGradient id="f7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4ede0"/><stop offset="0.55" stop-color="#F3EBDD"/><stop offset="1" stop-color="#d6cfc2"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <path d="M 150 130 L 158 200 M 250 130 L 242 200" stroke="#b6b0a6" stroke-width="2.5"/>
+      <path d="M 150 200 Q 200 220 250 200 L 262 380 Q 200 392 138 380 Z" fill="url(#f7)"/>
+</svg>

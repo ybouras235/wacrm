@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Chemise popeline Blanche">
+<defs><linearGradient id="f9" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#faf8f3"/><stop offset="0.55" stop-color="#FAF7F2"/><stop offset="1" stop-color="#dcd9d5"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <path d="M 140 120 L 182 100 L 200 130 L 218 100 L 260 120 L 316 300 L 292 312 L 252 200 L 254 380 L 146 380 L 148 200 L 108 312 L 84 300 Z" fill="url(#f9)"/>
+      <path d="M 182 100 L 200 130 L 170 126 Z M 218 100 L 200 130 L 230 126 Z" fill="#e6e3df"/>
+      <path d="M 200 130 L 200 380" stroke="#c8c6c2" stroke-width="1.2"/>
+      <circle cx="206" cy="160" r="3" fill="#afada9"/><circle cx="206" cy="210" r="3" fill="#afada9"/><circle cx="206" cy="260" r="3" fill="#afada9"/><circle cx="206" cy="310" r="3" fill="#afada9"/>
+</svg>

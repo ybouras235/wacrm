@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Mocassins Noirs">
+<defs><linearGradient id="f19" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3735"/><stop offset="0.55" stop-color="#2A2623"/><stop offset="1" stop-color="#25211f"/></linearGradient><linearGradient id="f20" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b3735"/><stop offset="0.55" stop-color="#2A2623"/><stop offset="1" stop-color="#25211f"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <path d="M 64 300 Q 70 240 140 236 L 196 250 L 196 316 L 78 316 Q 60 312 64 300 Z" fill="url(#f19)"/>
+      <path d="M 204 300 Q 210 240 280 236 L 336 250 L 336 316 L 218 316 Q 200 312 204 300 Z" fill="url(#f20)"/>
+      <path d="M 96 262 L 150 252 M 236 262 L 290 252" stroke="#6a6765" stroke-width="3"/>
+</svg>

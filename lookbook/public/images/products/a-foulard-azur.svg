@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Foulard en soie Azur">
+<defs><linearGradient id="f27" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a5bcd3"/><stop offset="0.55" stop-color="#9DB6CF"/><stop offset="1" stop-color="#8aa0b6"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <path d="M 80 120 L 320 120 L 320 360 L 80 360 Z" fill="url(#f27)" transform="rotate(8 200 240)"/>
+      <path d="M 104 144 L 296 144 L 296 336 L 104 336 Z" fill="none" stroke="#c4d3e2" stroke-width="3" transform="rotate(8 200 240)"/>
+      <path d="M 130 170 L 270 310 M 270 170 L 130 310" stroke="#859bb0" stroke-width="2" transform="rotate(8 200 240)"/>
+</svg>

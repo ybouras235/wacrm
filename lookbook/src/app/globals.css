@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ tokens */
+@theme inline {
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-jost), "Jost", ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+  --color-bone: #f4eee4; /* fond principal — beige clair */
+  --color-cream: #faf6ef; /* fond secondaire — crème */
+  --color-sand: #e9dfcf; /* sections alternatives — sable */
+  --color-sand-deep: #d9cab3;
+  --color-ink: #2b2622; /* texte principal — noir doux */
+  --color-taupe: #6b6057; /* texte secondaire — gris chaud (AA sur bone) */
+  --color-line: #d8ccba;
+  --color-clay: #8a6d52; /* beige foncé */
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --tracking-label: 0.18em;
+}
+
+/* ------------------------------------------------------------------- base */
+@layer base {
+  :root {
+    --accent: #c9a27e;
+    --header-h: 4.5rem;
+    color-scheme: light;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-bone text-ink font-sans antialiased;
+    font-feature-settings: "kern", "liga";
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif font-normal;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--accent) 35%, white);
+  }
+  :focus-visible {
+    outline: 1.5px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-sans text-[0.7rem] font-medium uppercase text-taupe;
+    letter-spacing: var(--tracking-label);
+  }
+  .container-editorial {
+    @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12;
+  }
+  .link-underline {
+    background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+    transition: background-size 0.5s var(--ease-editorial);
+  }
+  .link-underline:hover,
+  .link-underline:focus-visible {
+    background-size: 100% 1px;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

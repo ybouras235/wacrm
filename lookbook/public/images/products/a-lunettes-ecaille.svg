@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Lunettes Écaille">
+<defs><linearGradient id="f28" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#775843"/><stop offset="0.55" stop-color="#6B4A33"/><stop offset="1" stop-color="#5e412d"/></linearGradient><linearGradient id="f29" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#775843"/><stop offset="0.55" stop-color="#6B4A33"/><stop offset="1" stop-color="#5e412d"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <rect x="70" y="210" width="110" height="74" rx="30" fill="url(#f28)"/>
+      <rect x="220" y="210" width="110" height="74" rx="30" fill="url(#f29)"/>
+      <path d="M 180 230 Q 200 214 220 230" stroke="#6B4A33" stroke-width="8" fill="none"/>
+      <path d="M 70 222 L 40 210 M 330 222 L 360 210" stroke="#6B4A33" stroke-width="7"/>
+</svg>

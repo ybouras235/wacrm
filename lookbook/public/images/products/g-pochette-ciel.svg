@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Pochette Ciel">
+<defs><linearGradient id="f24" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bdcfe2"/><stop offset="0.55" stop-color="#B7CBDF"/><stop offset="1" stop-color="#a1b3c4"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <path d="M 80 200 L 320 200 L 320 330 L 80 330 Z" fill="url(#f24)"/>
+      <path d="M 80 200 L 320 200 L 200 280 Z" fill="#a5b7c9"/>
+      <circle cx="200" cy="276" r="6" fill="#C9A66B"/>
+</svg>

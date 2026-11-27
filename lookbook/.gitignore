@@ -1,0 +1,12 @@
+/node_modules
+/.next/
+/out/
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+.env*
+!.env.example
+# Runtime data written by the site (newsletter, messages, admin credentials)
+/data/runtime/
+# Images uploaded from the back-office
+/public/uploads/

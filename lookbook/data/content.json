@@ -1,0 +1,2312 @@
+{
+  "version": 1,
+  "settings": {
+    "brand": {
+      "name": "Maison Soline",
+      "tagline": "Vêtements composés, pour durer.",
+      "currency": "EUR",
+      "locale": "fr-FR",
+      "shopEnabled": false
+    },
+    "hero": {
+      "eyebrow": "Collection Printemps-Été 2026",
+      "title": "L'élégance se compose de détails.",
+      "subtitle": "Lumière de Sable : lin lavé, soie sablée et cuir caramel, pour des silhouettes qui se composent pièce par pièce.",
+      "image": {
+        "src": "/images/looks/sand-set/v1.svg",
+        "alt": "Mannequin portant blazer en lin dune, caraco en soie crème, pantalon large dune, mules en cuir caramel, cabas cognac et chapeau de paille"
+      },
+      "collectionId": "c-lumiere",
+      "lookId": "l-sand"
+    },
+    "lookOfTheDayId": "l-sky",
+    "manifesto": {
+      "title": "Moins de pièces, mieux pensées.",
+      "text": "Maison Soline dessine des vêtements qui se répondent. Chaque collection est construite comme une garde-robe : des matières nobles, des coupes intemporelles et des couleurs qui s'accordent entre elles, d'une saison à l'autre.",
+      "values": [
+        {
+          "title": "Matières nobles",
+          "text": "Lin lavé, soie, laine froide et cuirs tannés végétal, sélectionnés auprès d'ateliers européens."
+        },
+        {
+          "title": "Fabrication raisonnée",
+          "text": "Des séries courtes, produites au Portugal et en Italie, pour limiter les invendus."
+        },
+        {
+          "title": "Pièces qui durent",
+          "text": "Des coupes pensées pour traverser les saisons, et un service de retouche offert."
+        }
+      ],
+      "image": {
+        "src": "/images/editorial/atelier.svg",
+        "alt": "Drapé de lin et de soie dans l'atelier"
+      }
+    },
+    "about": {
+      "title": "Une maison de vêtements composés",
+      "intro": "Fondée en 2019 à Bordeaux, Maison Soline imagine des vestiaires plutôt que des pièces isolées. Notre conviction : une silhouette réussie est une affaire de proportions, de matières et de détails.",
+      "sections": [
+        {
+          "title": "L'atelier",
+          "text": "Chaque pièce est dessinée dans notre atelier bordelais, puis prototypée et ajustée sur plusieurs morphologies avant d'être confiée à nos ateliers partenaires.",
+          "image": {
+            "src": "/images/editorial/sauge.svg",
+            "alt": "Matières et échantillons de l'atelier"
+          }
+        },
+        {
+          "title": "Les matières",
+          "text": "Nous travaillons avec des filatures certifiées et privilégions les fibres naturelles, traçables et durables : lin européen, soie, laine mérinos, coton biologique.",
+          "image": {
+            "src": "/images/editorial/brume.svg",
+            "alt": "Échantillons de laine bleu brume"
+          }
+        },
+        {
+          "title": "Le service",
+          "text": "Conseil de style, retouches offertes, réparation : nous accompagnons chaque pièce bien après son achat."
+        }
+      ]
+    },
+    "contact": {
+      "email": "bonjour@maison-soline.example",
+      "phone": "+33 5 56 00 00 00",
+      "whatsapp": "33600000000",
+      "address": "12 rue des Remparts, 33000 Bordeaux",
+      "hours": "Du mardi au samedi, 10 h – 19 h"
+    },
+    "socials": {
+      "instagram": "https://www.instagram.com/",
+      "pinterest": "https://www.pinterest.com/",
+      "facebook": "https://www.facebook.com/",
+      "tiktok": ""
+    },
+    "faq": [
+      {
+        "question": "Puis-je acheter les pièces en ligne ?",
+        "answer": "La boutique en ligne ouvrira prochainement. En attendant, vous pouvez réserver une pièce par WhatsApp ou par e-mail : nous la mettons de côté en boutique ou l'expédions après confirmation."
+      },
+      {
+        "question": "Comment choisir ma taille ?",
+        "answer": "Nos coupes sont plutôt amples. Chaque fiche produit précise les tailles disponibles ; notre équipe vous conseille volontiers par WhatsApp."
+      },
+      {
+        "question": "Les photos du lookbook sont-elles contractuelles ?",
+        "answer": "Les couleurs peuvent légèrement varier selon votre écran. N'hésitez pas à demander des photos complémentaires."
+      },
+      {
+        "question": "Proposez-vous des retouches ?",
+        "answer": "Oui, les retouches simples (ourlets, manches) sont offertes en boutique."
+      },
+      {
+        "question": "Où sont fabriqués vos vêtements ?",
+        "answer": "Nos pièces sont fabriquées au Portugal et en Italie, dans des ateliers partenaires que nous visitons chaque saison."
+      }
+    ],
+    "legal": "Éditeur du site : Maison Soline SAS, au capital de 10 000 €, RCS Bordeaux 000 000 000, 12 rue des Remparts, 33000 Bordeaux.\n\nDirectrice de la publication : [à compléter].\n\nHébergeur : [nom, adresse et téléphone de l'hébergeur à compléter].\n\nPropriété intellectuelle : l'ensemble des contenus (textes, photographies, illustrations, logos) est la propriété exclusive de Maison Soline, sauf mention contraire. Toute reproduction sans autorisation est interdite.",
+    "privacy": "Responsable du traitement : Maison Soline SAS.\n\nDonnées collectées : adresse e-mail (newsletter), nom, e-mail et message (formulaire de contact). Ces données servent uniquement à vous répondre et à vous envoyer nos actualités si vous l'avez demandé.\n\nDurée de conservation : 3 ans à compter du dernier contact.\n\nMesure d'audience : uniquement après votre consentement, via un outil respectueux de la vie privée, sans cookie publicitaire.\n\nFavoris : vos looks favoris sont enregistrés uniquement dans votre navigateur (stockage local) et ne nous sont pas transmis.\n\nVos droits : accès, rectification, effacement, opposition. Écrivez-nous à l'adresse indiquée sur la page Contact. Vous pouvez également saisir la CNIL."
+  },
+  "collections": [
+    {
+      "id": "c-lumiere",
+      "slug": "printemps-ete-2026",
+      "name": "Lumière de Sable",
+      "season": "printemps-ete",
+      "year": 2026,
+      "tagline": "Le lin, la lumière et le temps long.",
+      "description": "Des silhouettes fluides en lin lavé et soie sablée, pensées pour les journées qui s'étirent jusqu'au soir.",
+      "editorial": "Lumière de Sable est née d'un été passé entre les dunes de la côte atlantique. Les teintes sont celles du sable mouillé, de la paille et du caramel ; les coupes laissent l'air circuler. Chaque pièce se superpose, se noue, se porte ouverte ou fermée — une garde-robe qui se compose plutôt qu'elle ne s'impose.",
+      "accent": "#C9A27E",
+      "styles": [
+        "Minimaliste",
+        "Estival"
+      ],
+      "order": 1,
+      "published": true,
+      "cover": {
+        "src": "/images/looks/sand-set/v1.svg",
+        "alt": "Lumière de Sable — The Sand Set"
+      }
+    },
+    {
+      "id": "c-brume",
+      "slug": "automne-hiver-2026",
+      "name": "Brume Marine",
+      "season": "automne-hiver",
+      "year": 2026,
+      "tagline": "Bleus brumeux et lignes précises.",
+      "description": "Une collection tailleur adoucie : trench ivoire, mailles légères et bleus de mer d'hiver.",
+      "editorial": "Brume Marine explore le tailleur dans sa version la plus douce. Les épaules sont nettes mais les matières sont tendres — laine froide, maille de coton, popeline. Le bleu ciel dialogue avec le marine profond, comme la mer sous un ciel d'octobre.",
+      "accent": "#8FA9C4",
+      "styles": [
+        "Tailoring",
+        "Urbain"
+      ],
+      "order": 2,
+      "published": true,
+      "cover": {
+        "src": "/images/looks/sky-set/v1.svg",
+        "alt": "Brume Marine — The Sky Set"
+      }
+    },
+    {
+      "id": "c-terre",
+      "slug": "croisiere-2027",
+      "name": "Terre Cuite",
+      "season": "croisiere",
+      "year": 2027,
+      "tagline": "La chaleur des argiles du Sud.",
+      "description": "Daim, côtes et jupes midi dans une palette terracotta, pour voyager léger vers le soleil.",
+      "editorial": "Terre Cuite emprunte ses couleurs aux poteries vernissées et aux murs ocres des villages du Sud. Les pièces se froissent sans se fatiguer, se roulent dans une valise et se portent du marché au dîner.",
+      "accent": "#C46F4E",
+      "styles": [
+        "Bohème",
+        "Voyage"
+      ],
+      "order": 3,
+      "published": true,
+      "cover": {
+        "src": "/images/looks/terracotta-set/v1.svg",
+        "alt": "Terre Cuite — The Terracotta Set"
+      }
+    }
+  ],
+  "looks": [
+    {
+      "id": "l-sand",
+      "slug": "sand-set",
+      "name": "The Sand Set",
+      "collectionId": "c-lumiere",
+      "description": "Blazer en lin, caraco de soie et pantalon large : l'uniforme d'été, dans toutes les nuances du sable.",
+      "accent": "#C9A27E",
+      "slots": [
+        {
+          "category": "jacket",
+          "productIds": [
+            "j-blazer-dune",
+            "j-surchemise-sauge",
+            "j-blazer-azur"
+          ],
+          "defaultProductId": "j-blazer-dune"
+        },
+        {
+          "category": "top",
+          "productIds": [
+            "t-caraco-creme"
+          ],
+          "defaultProductId": "t-caraco-creme"
+        },
+        {
+          "category": "bottom",
+          "productIds": [
+            "b-pantalon-dune",
+            "b-jupe-ivoire"
+          ],
+          "defaultProductId": "b-pantalon-dune"
+        },
+        {
+          "category": "shoes",
+          "productIds": [
+            "s-mules-caramel"
+          ],
+          "defaultProductId": "s-mules-caramel"
+        },
+        {
+          "category": "bag",
+          "productIds": [
+            "g-cabas-cognac",
+            "g-pochette-sauge"
+          ],
+          "defaultProductId": "g-cabas-cognac"
+        },
+        {
+          "category": "accessory",
+          "productIds": [
+            "a-chapeau-paille"
+          ],
+          "defaultProductId": "a-chapeau-paille"
+        }
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "image": {
+            "src": "/images/looks/sand-set/v1.svg",
+            "alt": "Mannequin portant blazer en lin dune, caraco en soie crème, pantalon large dune, mules en cuir caramel, cabas cognac et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-mules-caramel",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v2",
+          "image": {
+            "src": "/images/looks/sand-set/v2.svg",
+            "alt": "Mannequin portant blazer en lin dune, caraco en soie crème, pantalon large dune, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v3",
+          "image": {
+            "src": "/images/looks/sand-set/v3.svg",
+            "alt": "Mannequin portant blazer en lin dune, caraco en soie crème, jupe midi ivoire, mules en cuir caramel, cabas cognac et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-caraco-creme",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mules-caramel",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v4",
+          "image": {
+            "src": "/images/looks/sand-set/v4.svg",
+            "alt": "Mannequin portant blazer en lin dune, caraco en soie crème, jupe midi ivoire, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-caraco-creme",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v5",
+          "image": {
+            "src": "/images/looks/sand-set/v5.svg",
+            "alt": "Mannequin portant surchemise sauge, caraco en soie crème, pantalon large dune, mules en cuir caramel, cabas cognac et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sauge",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-mules-caramel",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v6",
+          "image": {
+            "src": "/images/looks/sand-set/v6.svg",
+            "alt": "Mannequin portant surchemise sauge, caraco en soie crème, pantalon large dune, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sauge",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v7",
+          "image": {
+            "src": "/images/looks/sand-set/v7.svg",
+            "alt": "Mannequin portant surchemise sauge, caraco en soie crème, jupe midi ivoire, mules en cuir caramel, cabas cognac et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sauge",
+            "top": "t-caraco-creme",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mules-caramel",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v8",
+          "image": {
+            "src": "/images/looks/sand-set/v8.svg",
+            "alt": "Mannequin portant surchemise sauge, caraco en soie crème, jupe midi ivoire, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sauge",
+            "top": "t-caraco-creme",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v9",
+          "image": {
+            "src": "/images/looks/sand-set/v9.svg",
+            "alt": "Mannequin portant blazer en lin azur, caraco en soie crème, pantalon large dune, mules en cuir caramel, cabas cognac et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-mules-caramel",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v10",
+          "image": {
+            "src": "/images/looks/sand-set/v10.svg",
+            "alt": "Mannequin portant blazer en lin azur, caraco en soie crème, pantalon large dune, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v11",
+          "image": {
+            "src": "/images/looks/sand-set/v11.svg",
+            "alt": "Mannequin portant blazer en lin azur, caraco en soie crème, jupe midi ivoire, mules en cuir caramel, cabas cognac et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-caraco-creme",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mules-caramel",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v12",
+          "image": {
+            "src": "/images/looks/sand-set/v12.svg",
+            "alt": "Mannequin portant blazer en lin azur, caraco en soie crème, jupe midi ivoire, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-caraco-creme",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        }
+      ],
+      "showTotal": true,
+      "order": 0,
+      "published": true
+    },
+    {
+      "id": "l-sky",
+      "slug": "sky-set",
+      "name": "The Sky Set",
+      "collectionId": "c-brume",
+      "description": "Le bleu ciel à l'honneur : blazer en lin, maille légère et pantalon marine pour une allure nette.",
+      "accent": "#8FA9C4",
+      "slots": [
+        {
+          "category": "jacket",
+          "productIds": [
+            "j-blazer-azur",
+            "j-trench-ivoire",
+            "j-blazer-dune"
+          ],
+          "defaultProductId": "j-blazer-azur"
+        },
+        {
+          "category": "top",
+          "productIds": [
+            "t-maille-ciel",
+            "t-chemise-blanche"
+          ],
+          "defaultProductId": "t-maille-ciel"
+        },
+        {
+          "category": "bottom",
+          "productIds": [
+            "b-pantalon-marine"
+          ],
+          "defaultProductId": "b-pantalon-marine"
+        },
+        {
+          "category": "shoes",
+          "productIds": [
+            "s-mocassins-noirs"
+          ],
+          "defaultProductId": "s-mocassins-noirs"
+        },
+        {
+          "category": "bag",
+          "productIds": [
+            "g-pochette-ciel",
+            "g-cabas-cognac"
+          ],
+          "defaultProductId": "g-pochette-ciel"
+        },
+        {
+          "category": "accessory",
+          "productIds": [
+            "a-foulard-azur"
+          ],
+          "defaultProductId": "a-foulard-azur"
+        }
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "image": {
+            "src": "/images/looks/sky-set/v1.svg",
+            "alt": "Mannequin portant blazer en lin azur, top maille ciel, pantalon à pinces marine, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-maille-ciel",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v2",
+          "image": {
+            "src": "/images/looks/sky-set/v2.svg",
+            "alt": "Mannequin portant blazer en lin azur, top maille ciel, pantalon à pinces marine, mocassins noirs, cabas cognac et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-maille-ciel",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v3",
+          "image": {
+            "src": "/images/looks/sky-set/v3.svg",
+            "alt": "Mannequin portant blazer en lin azur, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v4",
+          "image": {
+            "src": "/images/looks/sky-set/v4.svg",
+            "alt": "Mannequin portant blazer en lin azur, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, cabas cognac et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v5",
+          "image": {
+            "src": "/images/looks/sky-set/v5.svg",
+            "alt": "Mannequin portant trench ivoire, top maille ciel, pantalon à pinces marine, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-maille-ciel",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v6",
+          "image": {
+            "src": "/images/looks/sky-set/v6.svg",
+            "alt": "Mannequin portant trench ivoire, top maille ciel, pantalon à pinces marine, mocassins noirs, cabas cognac et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-maille-ciel",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v7",
+          "image": {
+            "src": "/images/looks/sky-set/v7.svg",
+            "alt": "Mannequin portant trench ivoire, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v8",
+          "image": {
+            "src": "/images/looks/sky-set/v8.svg",
+            "alt": "Mannequin portant trench ivoire, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, cabas cognac et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v9",
+          "image": {
+            "src": "/images/looks/sky-set/v9.svg",
+            "alt": "Mannequin portant blazer en lin dune, top maille ciel, pantalon à pinces marine, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-maille-ciel",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v10",
+          "image": {
+            "src": "/images/looks/sky-set/v10.svg",
+            "alt": "Mannequin portant blazer en lin dune, top maille ciel, pantalon à pinces marine, mocassins noirs, cabas cognac et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-maille-ciel",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v11",
+          "image": {
+            "src": "/images/looks/sky-set/v11.svg",
+            "alt": "Mannequin portant blazer en lin dune, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v12",
+          "image": {
+            "src": "/images/looks/sky-set/v12.svg",
+            "alt": "Mannequin portant blazer en lin dune, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, cabas cognac et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-foulard-azur"
+          }
+        }
+      ],
+      "showTotal": true,
+      "order": 1,
+      "published": true
+    },
+    {
+      "id": "l-terracotta",
+      "slug": "terracotta-set",
+      "name": "The Terracotta Set",
+      "collectionId": "c-terre",
+      "description": "Daim terre, côtes brique et jupe midi : une silhouette solaire, pensée pour voyager.",
+      "accent": "#C46F4E",
+      "slots": [
+        {
+          "category": "jacket",
+          "productIds": [
+            "j-veste-daim-terre",
+            "j-surchemise-sable",
+            "j-trench-ivoire"
+          ],
+          "defaultProductId": "j-veste-daim-terre"
+        },
+        {
+          "category": "top",
+          "productIds": [
+            "t-debardeur-brique"
+          ],
+          "defaultProductId": "t-debardeur-brique"
+        },
+        {
+          "category": "bottom",
+          "productIds": [
+            "b-jupe-terracotta",
+            "b-pantalon-dune"
+          ],
+          "defaultProductId": "b-jupe-terracotta"
+        },
+        {
+          "category": "shoes",
+          "productIds": [
+            "s-sandales-creme"
+          ],
+          "defaultProductId": "s-sandales-creme"
+        },
+        {
+          "category": "bag",
+          "productIds": [
+            "g-sac-epaule-creme",
+            "g-cabas-cognac"
+          ],
+          "defaultProductId": "g-sac-epaule-creme"
+        },
+        {
+          "category": "accessory",
+          "productIds": [
+            "a-lunettes-ecaille"
+          ],
+          "defaultProductId": "a-lunettes-ecaille"
+        }
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "image": {
+            "src": "/images/looks/terracotta-set/v1.svg",
+            "alt": "Mannequin portant veste en daim terre, débardeur côtelé brique, jupe midi terracotta, sandales crème, sac épaule crème et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-veste-daim-terre",
+            "top": "t-debardeur-brique",
+            "bottom": "b-jupe-terracotta",
+            "shoes": "s-sandales-creme",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v2",
+          "image": {
+            "src": "/images/looks/terracotta-set/v2.svg",
+            "alt": "Mannequin portant veste en daim terre, débardeur côtelé brique, jupe midi terracotta, sandales crème, cabas cognac et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-veste-daim-terre",
+            "top": "t-debardeur-brique",
+            "bottom": "b-jupe-terracotta",
+            "shoes": "s-sandales-creme",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v3",
+          "image": {
+            "src": "/images/looks/terracotta-set/v3.svg",
+            "alt": "Mannequin portant veste en daim terre, débardeur côtelé brique, pantalon large dune, sandales crème, sac épaule crème et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-veste-daim-terre",
+            "top": "t-debardeur-brique",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-sandales-creme",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v4",
+          "image": {
+            "src": "/images/looks/terracotta-set/v4.svg",
+            "alt": "Mannequin portant veste en daim terre, débardeur côtelé brique, pantalon large dune, sandales crème, cabas cognac et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-veste-daim-terre",
+            "top": "t-debardeur-brique",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-sandales-creme",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v5",
+          "image": {
+            "src": "/images/looks/terracotta-set/v5.svg",
+            "alt": "Mannequin portant surchemise sable, débardeur côtelé brique, jupe midi terracotta, sandales crème, sac épaule crème et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sable",
+            "top": "t-debardeur-brique",
+            "bottom": "b-jupe-terracotta",
+            "shoes": "s-sandales-creme",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v6",
+          "image": {
+            "src": "/images/looks/terracotta-set/v6.svg",
+            "alt": "Mannequin portant surchemise sable, débardeur côtelé brique, jupe midi terracotta, sandales crème, cabas cognac et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sable",
+            "top": "t-debardeur-brique",
+            "bottom": "b-jupe-terracotta",
+            "shoes": "s-sandales-creme",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v7",
+          "image": {
+            "src": "/images/looks/terracotta-set/v7.svg",
+            "alt": "Mannequin portant surchemise sable, débardeur côtelé brique, pantalon large dune, sandales crème, sac épaule crème et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sable",
+            "top": "t-debardeur-brique",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-sandales-creme",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v8",
+          "image": {
+            "src": "/images/looks/terracotta-set/v8.svg",
+            "alt": "Mannequin portant surchemise sable, débardeur côtelé brique, pantalon large dune, sandales crème, cabas cognac et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sable",
+            "top": "t-debardeur-brique",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-sandales-creme",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v9",
+          "image": {
+            "src": "/images/looks/terracotta-set/v9.svg",
+            "alt": "Mannequin portant trench ivoire, débardeur côtelé brique, jupe midi terracotta, sandales crème, sac épaule crème et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-debardeur-brique",
+            "bottom": "b-jupe-terracotta",
+            "shoes": "s-sandales-creme",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v10",
+          "image": {
+            "src": "/images/looks/terracotta-set/v10.svg",
+            "alt": "Mannequin portant trench ivoire, débardeur côtelé brique, jupe midi terracotta, sandales crème, cabas cognac et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-debardeur-brique",
+            "bottom": "b-jupe-terracotta",
+            "shoes": "s-sandales-creme",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v11",
+          "image": {
+            "src": "/images/looks/terracotta-set/v11.svg",
+            "alt": "Mannequin portant trench ivoire, débardeur côtelé brique, pantalon large dune, sandales crème, sac épaule crème et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-debardeur-brique",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-sandales-creme",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-lunettes-ecaille"
+          }
+        },
+        {
+          "id": "v12",
+          "image": {
+            "src": "/images/looks/terracotta-set/v12.svg",
+            "alt": "Mannequin portant trench ivoire, débardeur côtelé brique, pantalon large dune, sandales crème, cabas cognac et lunettes écaille"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-debardeur-brique",
+            "bottom": "b-pantalon-dune",
+            "shoes": "s-sandales-creme",
+            "bag": "g-cabas-cognac",
+            "accessory": "a-lunettes-ecaille"
+          }
+        }
+      ],
+      "showTotal": true,
+      "order": 2,
+      "published": true
+    },
+    {
+      "id": "l-sage",
+      "slug": "sage-set",
+      "name": "The Sage Set",
+      "collectionId": "c-lumiere",
+      "description": "Ton sur ton végétal : surchemise et pantalon fluide sauge, adoucis par la soie crème.",
+      "accent": "#9EAB8F",
+      "slots": [
+        {
+          "category": "jacket",
+          "productIds": [
+            "j-surchemise-sauge",
+            "j-blazer-dune",
+            "j-surchemise-sable"
+          ],
+          "defaultProductId": "j-surchemise-sauge"
+        },
+        {
+          "category": "top",
+          "productIds": [
+            "t-pull-sauge",
+            "t-caraco-creme"
+          ],
+          "defaultProductId": "t-pull-sauge"
+        },
+        {
+          "category": "bottom",
+          "productIds": [
+            "b-pantalon-sauge"
+          ],
+          "defaultProductId": "b-pantalon-sauge"
+        },
+        {
+          "category": "shoes",
+          "productIds": [
+            "s-mules-caramel"
+          ],
+          "defaultProductId": "s-mules-caramel"
+        },
+        {
+          "category": "bag",
+          "productIds": [
+            "g-pochette-sauge",
+            "g-sac-epaule-creme"
+          ],
+          "defaultProductId": "g-pochette-sauge"
+        },
+        {
+          "category": "accessory",
+          "productIds": [
+            "a-chapeau-paille"
+          ],
+          "defaultProductId": "a-chapeau-paille"
+        }
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "image": {
+            "src": "/images/looks/sage-set/v1.svg",
+            "alt": "Mannequin portant surchemise sauge, pull fin sauge, pantalon fluide sauge, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sauge",
+            "top": "t-pull-sauge",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v2",
+          "image": {
+            "src": "/images/looks/sage-set/v2.svg",
+            "alt": "Mannequin portant surchemise sauge, pull fin sauge, pantalon fluide sauge, mules en cuir caramel, sac épaule crème et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sauge",
+            "top": "t-pull-sauge",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v3",
+          "image": {
+            "src": "/images/looks/sage-set/v3.svg",
+            "alt": "Mannequin portant surchemise sauge, caraco en soie crème, pantalon fluide sauge, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sauge",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v4",
+          "image": {
+            "src": "/images/looks/sage-set/v4.svg",
+            "alt": "Mannequin portant surchemise sauge, caraco en soie crème, pantalon fluide sauge, mules en cuir caramel, sac épaule crème et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sauge",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v5",
+          "image": {
+            "src": "/images/looks/sage-set/v5.svg",
+            "alt": "Mannequin portant blazer en lin dune, pull fin sauge, pantalon fluide sauge, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-pull-sauge",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v6",
+          "image": {
+            "src": "/images/looks/sage-set/v6.svg",
+            "alt": "Mannequin portant blazer en lin dune, pull fin sauge, pantalon fluide sauge, mules en cuir caramel, sac épaule crème et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-pull-sauge",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v7",
+          "image": {
+            "src": "/images/looks/sage-set/v7.svg",
+            "alt": "Mannequin portant blazer en lin dune, caraco en soie crème, pantalon fluide sauge, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v8",
+          "image": {
+            "src": "/images/looks/sage-set/v8.svg",
+            "alt": "Mannequin portant blazer en lin dune, caraco en soie crème, pantalon fluide sauge, mules en cuir caramel, sac épaule crème et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-blazer-dune",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v9",
+          "image": {
+            "src": "/images/looks/sage-set/v9.svg",
+            "alt": "Mannequin portant surchemise sable, pull fin sauge, pantalon fluide sauge, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sable",
+            "top": "t-pull-sauge",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v10",
+          "image": {
+            "src": "/images/looks/sage-set/v10.svg",
+            "alt": "Mannequin portant surchemise sable, pull fin sauge, pantalon fluide sauge, mules en cuir caramel, sac épaule crème et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sable",
+            "top": "t-pull-sauge",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v11",
+          "image": {
+            "src": "/images/looks/sage-set/v11.svg",
+            "alt": "Mannequin portant surchemise sable, caraco en soie crème, pantalon fluide sauge, mules en cuir caramel, pochette sauge et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sable",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-pochette-sauge",
+            "accessory": "a-chapeau-paille"
+          }
+        },
+        {
+          "id": "v12",
+          "image": {
+            "src": "/images/looks/sage-set/v12.svg",
+            "alt": "Mannequin portant surchemise sable, caraco en soie crème, pantalon fluide sauge, mules en cuir caramel, sac épaule crème et chapeau de paille"
+          },
+          "selection": {
+            "jacket": "j-surchemise-sable",
+            "top": "t-caraco-creme",
+            "bottom": "b-pantalon-sauge",
+            "shoes": "s-mules-caramel",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-chapeau-paille"
+          }
+        }
+      ],
+      "showTotal": true,
+      "order": 3,
+      "published": true
+    },
+    {
+      "id": "l-ivory",
+      "slug": "ivory-set",
+      "name": "The Ivory Set",
+      "collectionId": "c-brume",
+      "description": "Trench ivoire et jupe satinée : l'élégance tranquille d'une journée de demi-saison.",
+      "accent": "#BFB3A0",
+      "slots": [
+        {
+          "category": "jacket",
+          "productIds": [
+            "j-trench-ivoire",
+            "j-blazer-azur",
+            "j-veste-daim-terre"
+          ],
+          "defaultProductId": "j-trench-ivoire"
+        },
+        {
+          "category": "top",
+          "productIds": [
+            "t-chemise-blanche"
+          ],
+          "defaultProductId": "t-chemise-blanche"
+        },
+        {
+          "category": "bottom",
+          "productIds": [
+            "b-jupe-ivoire",
+            "b-pantalon-marine"
+          ],
+          "defaultProductId": "b-jupe-ivoire"
+        },
+        {
+          "category": "shoes",
+          "productIds": [
+            "s-mocassins-noirs"
+          ],
+          "defaultProductId": "s-mocassins-noirs"
+        },
+        {
+          "category": "bag",
+          "productIds": [
+            "g-pochette-ciel",
+            "g-sac-epaule-creme"
+          ],
+          "defaultProductId": "g-pochette-ciel"
+        },
+        {
+          "category": "accessory",
+          "productIds": [
+            "a-foulard-azur"
+          ],
+          "defaultProductId": "a-foulard-azur"
+        }
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "image": {
+            "src": "/images/looks/ivory-set/v1.svg",
+            "alt": "Mannequin portant trench ivoire, chemise popeline blanche, jupe midi ivoire, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-chemise-blanche",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v2",
+          "image": {
+            "src": "/images/looks/ivory-set/v2.svg",
+            "alt": "Mannequin portant trench ivoire, chemise popeline blanche, jupe midi ivoire, mocassins noirs, sac épaule crème et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-chemise-blanche",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v3",
+          "image": {
+            "src": "/images/looks/ivory-set/v3.svg",
+            "alt": "Mannequin portant trench ivoire, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v4",
+          "image": {
+            "src": "/images/looks/ivory-set/v4.svg",
+            "alt": "Mannequin portant trench ivoire, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, sac épaule crème et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-trench-ivoire",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v5",
+          "image": {
+            "src": "/images/looks/ivory-set/v5.svg",
+            "alt": "Mannequin portant blazer en lin azur, chemise popeline blanche, jupe midi ivoire, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-chemise-blanche",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v6",
+          "image": {
+            "src": "/images/looks/ivory-set/v6.svg",
+            "alt": "Mannequin portant blazer en lin azur, chemise popeline blanche, jupe midi ivoire, mocassins noirs, sac épaule crème et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-chemise-blanche",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v7",
+          "image": {
+            "src": "/images/looks/ivory-set/v7.svg",
+            "alt": "Mannequin portant blazer en lin azur, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v8",
+          "image": {
+            "src": "/images/looks/ivory-set/v8.svg",
+            "alt": "Mannequin portant blazer en lin azur, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, sac épaule crème et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-blazer-azur",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v9",
+          "image": {
+            "src": "/images/looks/ivory-set/v9.svg",
+            "alt": "Mannequin portant veste en daim terre, chemise popeline blanche, jupe midi ivoire, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-veste-daim-terre",
+            "top": "t-chemise-blanche",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v10",
+          "image": {
+            "src": "/images/looks/ivory-set/v10.svg",
+            "alt": "Mannequin portant veste en daim terre, chemise popeline blanche, jupe midi ivoire, mocassins noirs, sac épaule crème et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-veste-daim-terre",
+            "top": "t-chemise-blanche",
+            "bottom": "b-jupe-ivoire",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v11",
+          "image": {
+            "src": "/images/looks/ivory-set/v11.svg",
+            "alt": "Mannequin portant veste en daim terre, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, pochette ciel et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-veste-daim-terre",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-pochette-ciel",
+            "accessory": "a-foulard-azur"
+          }
+        },
+        {
+          "id": "v12",
+          "image": {
+            "src": "/images/looks/ivory-set/v12.svg",
+            "alt": "Mannequin portant veste en daim terre, chemise popeline blanche, pantalon à pinces marine, mocassins noirs, sac épaule crème et foulard en soie azur"
+          },
+          "selection": {
+            "jacket": "j-veste-daim-terre",
+            "top": "t-chemise-blanche",
+            "bottom": "b-pantalon-marine",
+            "shoes": "s-mocassins-noirs",
+            "bag": "g-sac-epaule-creme",
+            "accessory": "a-foulard-azur"
+          }
+        }
+      ],
+      "showTotal": true,
+      "order": 4,
+      "published": true
+    }
+  ],
+  "products": [
+    {
+      "id": "j-blazer-dune",
+      "slug": "blazer-dune",
+      "name": "Blazer en lin Dune",
+      "category": "jacket",
+      "collectionId": "c-lumiere",
+      "price": 390,
+      "description": "Une pièce structurée mais souple, coupée pour se porter ouverte sur une silhouette fluide ou fermée comme une veste tailleur.",
+      "material": "100 % lin lavé, doublure en cupro",
+      "care": "Nettoyage à sec recommandé. Repasser à température moyenne sur l'envers.",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "Dune",
+          "hex": "#D8C3A5"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/j-blazer-dune.svg",
+          "alt": "Blazer en lin Dune, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/j-blazer-dune-detail.svg",
+          "alt": "Gros plan sur la matière : 100 % lin lavé, doublure en cupro"
+        }
+      ],
+      "available": true,
+      "order": 0,
+      "published": true
+    },
+    {
+      "id": "j-blazer-azur",
+      "slug": "blazer-azur",
+      "name": "Blazer en lin Azur",
+      "category": "jacket",
+      "collectionId": "c-brume",
+      "price": 390,
+      "description": "Une pièce structurée mais souple, coupée pour se porter ouverte sur une silhouette fluide ou fermée comme une veste tailleur.",
+      "material": "100 % lin lavé, doublure en cupro",
+      "care": "Nettoyage à sec recommandé. Repasser à température moyenne sur l'envers.",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "Azur",
+          "hex": "#A9C1D9"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/j-blazer-azur.svg",
+          "alt": "Blazer en lin Azur, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/j-blazer-azur-detail.svg",
+          "alt": "Gros plan sur la matière : 100 % lin lavé, doublure en cupro"
+        }
+      ],
+      "available": true,
+      "order": 1,
+      "published": true
+    },
+    {
+      "id": "j-veste-daim-terre",
+      "slug": "veste-daim-terre",
+      "name": "Veste en daim Terre",
+      "category": "jacket",
+      "collectionId": "c-terre",
+      "price": 640,
+      "description": "Une pièce structurée mais souple, coupée pour se porter ouverte sur une silhouette fluide ou fermée comme une veste tailleur.",
+      "material": "Daim d'agneau, doublure soie",
+      "care": "Nettoyage à sec recommandé. Repasser à température moyenne sur l'envers.",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "Terre",
+          "hex": "#B8643F"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/j-veste-daim-terre.svg",
+          "alt": "Veste en daim Terre, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/j-veste-daim-terre-detail.svg",
+          "alt": "Gros plan sur la matière : Daim d'agneau, doublure soie"
+        }
+      ],
+      "available": true,
+      "order": 2,
+      "published": true
+    },
+    {
+      "id": "j-trench-ivoire",
+      "slug": "trench-ivoire",
+      "name": "Trench Ivoire",
+      "category": "jacket",
+      "collectionId": "c-brume",
+      "price": 520,
+      "description": "Une pièce structurée mais souple, coupée pour se porter ouverte sur une silhouette fluide ou fermée comme une veste tailleur.",
+      "material": "Gabardine de coton déperlante",
+      "care": "Nettoyage à sec recommandé. Repasser à température moyenne sur l'envers.",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "Ivoire",
+          "hex": "#EEE6D8"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/j-trench-ivoire.svg",
+          "alt": "Trench Ivoire, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/j-trench-ivoire-detail.svg",
+          "alt": "Gros plan sur la matière : Gabardine de coton déperlante"
+        }
+      ],
+      "available": true,
+      "order": 3,
+      "published": true
+    },
+    {
+      "id": "j-surchemise-sauge",
+      "slug": "surchemise-sauge",
+      "name": "Surchemise Sauge",
+      "category": "jacket",
+      "collectionId": "c-lumiere",
+      "price": 260,
+      "description": "Une pièce structurée mais souple, coupée pour se porter ouverte sur une silhouette fluide ou fermée comme une veste tailleur.",
+      "material": "Lin et coton",
+      "care": "Nettoyage à sec recommandé. Repasser à température moyenne sur l'envers.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Sauge",
+          "hex": "#A8B59A"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/j-surchemise-sauge.svg",
+          "alt": "Surchemise Sauge, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/j-surchemise-sauge-detail.svg",
+          "alt": "Gros plan sur la matière : Lin et coton"
+        }
+      ],
+      "available": true,
+      "order": 4,
+      "published": true
+    },
+    {
+      "id": "j-surchemise-sable",
+      "slug": "surchemise-sable",
+      "name": "Surchemise Sable",
+      "category": "jacket",
+      "collectionId": "c-terre",
+      "price": 260,
+      "description": "Une pièce structurée mais souple, coupée pour se porter ouverte sur une silhouette fluide ou fermée comme une veste tailleur.",
+      "material": "Lin et coton",
+      "care": "Nettoyage à sec recommandé. Repasser à température moyenne sur l'envers.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Sable",
+          "hex": "#D6BD98"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/j-surchemise-sable.svg",
+          "alt": "Surchemise Sable, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/j-surchemise-sable-detail.svg",
+          "alt": "Gros plan sur la matière : Lin et coton"
+        }
+      ],
+      "available": true,
+      "order": 5,
+      "published": true
+    },
+    {
+      "id": "t-caraco-creme",
+      "slug": "caraco-creme",
+      "name": "Caraco en soie Crème",
+      "category": "top",
+      "collectionId": "c-lumiere",
+      "price": 180,
+      "description": "Un essentiel à la main délicate, pensé pour se glisser sous une veste ou se suffire à lui-même.",
+      "material": "100 % soie sablée",
+      "care": "Lavage à la main à 30 °C. Séchage à plat.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Crème",
+          "hex": "#F3EBDD"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/t-caraco-creme.svg",
+          "alt": "Caraco en soie Crème, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/t-caraco-creme-detail.svg",
+          "alt": "Gros plan sur la matière : 100 % soie sablée"
+        }
+      ],
+      "available": true,
+      "order": 6,
+      "published": true
+    },
+    {
+      "id": "t-maille-ciel",
+      "slug": "maille-ciel",
+      "name": "Top maille Ciel",
+      "category": "top",
+      "collectionId": "c-brume",
+      "price": 160,
+      "description": "Un essentiel à la main délicate, pensé pour se glisser sous une veste ou se suffire à lui-même.",
+      "material": "Coton et cachemire",
+      "care": "Lavage à la main à 30 °C. Séchage à plat.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Ciel",
+          "hex": "#CBD9E6"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/t-maille-ciel.svg",
+          "alt": "Top maille Ciel, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/t-maille-ciel-detail.svg",
+          "alt": "Gros plan sur la matière : Coton et cachemire"
+        }
+      ],
+      "available": true,
+      "order": 7,
+      "published": true
+    },
+    {
+      "id": "t-chemise-blanche",
+      "slug": "chemise-blanche",
+      "name": "Chemise popeline Blanche",
+      "category": "top",
+      "collectionId": "c-brume",
+      "price": 150,
+      "description": "Un essentiel à la main délicate, pensé pour se glisser sous une veste ou se suffire à lui-même.",
+      "material": "Popeline de coton bio",
+      "care": "Lavage à la main à 30 °C. Séchage à plat.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Blanc",
+          "hex": "#FAF7F2"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/t-chemise-blanche.svg",
+          "alt": "Chemise popeline Blanche, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/t-chemise-blanche-detail.svg",
+          "alt": "Gros plan sur la matière : Popeline de coton bio"
+        }
+      ],
+      "available": false,
+      "order": 8,
+      "published": true
+    },
+    {
+      "id": "t-debardeur-brique",
+      "slug": "debardeur-brique",
+      "name": "Débardeur côtelé Brique",
+      "category": "top",
+      "collectionId": "c-terre",
+      "price": 95,
+      "description": "Un essentiel à la main délicate, pensé pour se glisser sous une veste ou se suffire à lui-même.",
+      "material": "Côte de coton et modal",
+      "care": "Lavage à la main à 30 °C. Séchage à plat.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Brique",
+          "hex": "#C77A57"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/t-debardeur-brique.svg",
+          "alt": "Débardeur côtelé Brique, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/t-debardeur-brique-detail.svg",
+          "alt": "Gros plan sur la matière : Côte de coton et modal"
+        }
+      ],
+      "available": true,
+      "order": 9,
+      "published": true
+    },
+    {
+      "id": "t-pull-sauge",
+      "slug": "pull-sauge",
+      "name": "Pull fin Sauge",
+      "category": "top",
+      "collectionId": "c-lumiere",
+      "price": 210,
+      "description": "Un essentiel à la main délicate, pensé pour se glisser sous une veste ou se suffire à lui-même.",
+      "material": "Laine mérinos extra-fine",
+      "care": "Lavage à la main à 30 °C. Séchage à plat.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Sauge",
+          "hex": "#BFC8AF"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/t-pull-sauge.svg",
+          "alt": "Pull fin Sauge, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/t-pull-sauge-detail.svg",
+          "alt": "Gros plan sur la matière : Laine mérinos extra-fine"
+        }
+      ],
+      "available": true,
+      "order": 10,
+      "published": true
+    },
+    {
+      "id": "b-pantalon-dune",
+      "slug": "pantalon-dune",
+      "name": "Pantalon large Dune",
+      "category": "bottom",
+      "collectionId": "c-lumiere",
+      "price": 240,
+      "description": "Une ligne longue et fluide qui allonge la silhouette et accompagne le mouvement.",
+      "material": "100 % lin lavé",
+      "care": "Lavage délicat à 30 °C. Ne pas sécher en machine.",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "Dune",
+          "hex": "#CDB797"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/b-pantalon-dune.svg",
+          "alt": "Pantalon large Dune, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/b-pantalon-dune-detail.svg",
+          "alt": "Gros plan sur la matière : 100 % lin lavé"
+        }
+      ],
+      "available": true,
+      "order": 11,
+      "published": true
+    },
+    {
+      "id": "b-pantalon-marine",
+      "slug": "pantalon-marine",
+      "name": "Pantalon à pinces Marine",
+      "category": "bottom",
+      "collectionId": "c-brume",
+      "price": 260,
+      "description": "Une ligne longue et fluide qui allonge la silhouette et accompagne le mouvement.",
+      "material": "Laine froide",
+      "care": "Lavage délicat à 30 °C. Ne pas sécher en machine.",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "Marine",
+          "hex": "#3E4A61"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/b-pantalon-marine.svg",
+          "alt": "Pantalon à pinces Marine, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/b-pantalon-marine-detail.svg",
+          "alt": "Gros plan sur la matière : Laine froide"
+        }
+      ],
+      "available": true,
+      "order": 12,
+      "published": true
+    },
+    {
+      "id": "b-jupe-ivoire",
+      "slug": "jupe-ivoire",
+      "name": "Jupe midi Ivoire",
+      "category": "bottom",
+      "collectionId": "c-brume",
+      "price": 220,
+      "description": "Une ligne longue et fluide qui allonge la silhouette et accompagne le mouvement.",
+      "material": "Satin de viscose",
+      "care": "Lavage délicat à 30 °C. Ne pas sécher en machine.",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "Ivoire",
+          "hex": "#EFE7DA"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/b-jupe-ivoire.svg",
+          "alt": "Jupe midi Ivoire, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/b-jupe-ivoire-detail.svg",
+          "alt": "Gros plan sur la matière : Satin de viscose"
+        }
+      ],
+      "available": true,
+      "order": 13,
+      "published": true
+    },
+    {
+      "id": "b-jupe-terracotta",
+      "slug": "jupe-terracotta",
+      "name": "Jupe midi Terracotta",
+      "category": "bottom",
+      "collectionId": "c-terre",
+      "price": 220,
+      "description": "Une ligne longue et fluide qui allonge la silhouette et accompagne le mouvement.",
+      "material": "Satin de viscose",
+      "care": "Lavage délicat à 30 °C. Ne pas sécher en machine.",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40"
+      ],
+      "colors": [
+        {
+          "name": "Terracotta",
+          "hex": "#B5603D"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/b-jupe-terracotta.svg",
+          "alt": "Jupe midi Terracotta, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/b-jupe-terracotta-detail.svg",
+          "alt": "Gros plan sur la matière : Satin de viscose"
+        }
+      ],
+      "available": true,
+      "order": 14,
+      "published": true
+    },
+    {
+      "id": "b-pantalon-sauge",
+      "slug": "pantalon-sauge",
+      "name": "Pantalon fluide Sauge",
+      "category": "bottom",
+      "collectionId": "c-lumiere",
+      "price": 230,
+      "description": "Une ligne longue et fluide qui allonge la silhouette et accompagne le mouvement.",
+      "material": "Crêpe fluide",
+      "care": "Lavage délicat à 30 °C. Ne pas sécher en machine.",
+      "sizes": [
+        "34",
+        "36",
+        "38",
+        "40",
+        "42"
+      ],
+      "colors": [
+        {
+          "name": "Sauge",
+          "hex": "#9EAB8F"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/b-pantalon-sauge.svg",
+          "alt": "Pantalon fluide Sauge, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/b-pantalon-sauge-detail.svg",
+          "alt": "Gros plan sur la matière : Crêpe fluide"
+        }
+      ],
+      "available": true,
+      "order": 15,
+      "published": true
+    },
+    {
+      "id": "s-mules-caramel",
+      "slug": "mules-caramel",
+      "name": "Mules en cuir Caramel",
+      "category": "shoes",
+      "collectionId": "c-lumiere",
+      "price": 290,
+      "description": "Montées à la main, confortables dès le premier jour et pensées pour durer.",
+      "material": "Cuir de veau tanné végétal",
+      "care": "Nourrir le cuir régulièrement avec une crème incolore.",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "colors": [
+        {
+          "name": "Caramel",
+          "hex": "#A87452"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/s-mules-caramel.svg",
+          "alt": "Mules en cuir Caramel, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/s-mules-caramel-detail.svg",
+          "alt": "Gros plan sur la matière : Cuir de veau tanné végétal"
+        }
+      ],
+      "available": true,
+      "order": 16,
+      "published": true
+    },
+    {
+      "id": "s-mocassins-noirs",
+      "slug": "mocassins-noirs",
+      "name": "Mocassins Noirs",
+      "category": "shoes",
+      "collectionId": "c-brume",
+      "price": 320,
+      "description": "Montées à la main, confortables dès le premier jour et pensées pour durer.",
+      "material": "Cuir box poli",
+      "care": "Nourrir le cuir régulièrement avec une crème incolore.",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "colors": [
+        {
+          "name": "Noir",
+          "hex": "#2A2623"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/s-mocassins-noirs.svg",
+          "alt": "Mocassins Noirs, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/s-mocassins-noirs-detail.svg",
+          "alt": "Gros plan sur la matière : Cuir box poli"
+        }
+      ],
+      "available": false,
+      "order": 17,
+      "published": true
+    },
+    {
+      "id": "s-sandales-creme",
+      "slug": "sandales-creme",
+      "name": "Sandales Crème",
+      "category": "shoes",
+      "collectionId": "c-terre",
+      "price": 210,
+      "description": "Montées à la main, confortables dès le premier jour et pensées pour durer.",
+      "material": "Cuir nappa",
+      "care": "Nourrir le cuir régulièrement avec une crème incolore.",
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "colors": [
+        {
+          "name": "Crème",
+          "hex": "#E9DCC6"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/s-sandales-creme.svg",
+          "alt": "Sandales Crème, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/s-sandales-creme-detail.svg",
+          "alt": "Gros plan sur la matière : Cuir nappa"
+        }
+      ],
+      "available": true,
+      "order": 18,
+      "published": true
+    },
+    {
+      "id": "g-cabas-cognac",
+      "slug": "cabas-cognac",
+      "name": "Cabas Cognac",
+      "category": "bag",
+      "collectionId": "c-lumiere",
+      "price": 450,
+      "description": "Assez grand pour l'essentiel, assez léger pour le quotidien. Finitions bord-franc peintes à la main.",
+      "material": "Cuir pleine fleur",
+      "care": "Stocker dans sa housse en coton, à l'abri de la lumière.",
+      "sizes": [
+        "Unique"
+      ],
+      "colors": [
+        {
+          "name": "Cognac",
+          "hex": "#9A5B34"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/g-cabas-cognac.svg",
+          "alt": "Cabas Cognac, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/g-cabas-cognac-detail.svg",
+          "alt": "Gros plan sur la matière : Cuir pleine fleur"
+        }
+      ],
+      "available": true,
+      "order": 19,
+      "published": true
+    },
+    {
+      "id": "g-sac-epaule-creme",
+      "slug": "sac-epaule-creme",
+      "name": "Sac épaule Crème",
+      "category": "bag",
+      "collectionId": "c-terre",
+      "price": 380,
+      "description": "Assez grand pour l'essentiel, assez léger pour le quotidien. Finitions bord-franc peintes à la main.",
+      "material": "Cuir grainé",
+      "care": "Stocker dans sa housse en coton, à l'abri de la lumière.",
+      "sizes": [
+        "Unique"
+      ],
+      "colors": [
+        {
+          "name": "Crème",
+          "hex": "#EADFCB"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/g-sac-epaule-creme.svg",
+          "alt": "Sac épaule Crème, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/g-sac-epaule-creme-detail.svg",
+          "alt": "Gros plan sur la matière : Cuir grainé"
+        }
+      ],
+      "available": true,
+      "order": 20,
+      "published": true
+    },
+    {
+      "id": "g-pochette-ciel",
+      "slug": "pochette-ciel",
+      "name": "Pochette Ciel",
+      "category": "bag",
+      "collectionId": "c-brume",
+      "price": 240,
+      "description": "Assez grand pour l'essentiel, assez léger pour le quotidien. Finitions bord-franc peintes à la main.",
+      "material": "Cuir lisse",
+      "care": "Stocker dans sa housse en coton, à l'abri de la lumière.",
+      "sizes": [
+        "Unique"
+      ],
+      "colors": [
+        {
+          "name": "Ciel",
+          "hex": "#B7CBDF"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/g-pochette-ciel.svg",
+          "alt": "Pochette Ciel, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/g-pochette-ciel-detail.svg",
+          "alt": "Gros plan sur la matière : Cuir lisse"
+        }
+      ],
+      "available": true,
+      "order": 21,
+      "published": true
+    },
+    {
+      "id": "g-pochette-sauge",
+      "slug": "pochette-sauge",
+      "name": "Pochette Sauge",
+      "category": "bag",
+      "collectionId": "c-lumiere",
+      "price": 240,
+      "description": "Assez grand pour l'essentiel, assez léger pour le quotidien. Finitions bord-franc peintes à la main.",
+      "material": "Cuir lisse",
+      "care": "Stocker dans sa housse en coton, à l'abri de la lumière.",
+      "sizes": [
+        "Unique"
+      ],
+      "colors": [
+        {
+          "name": "Sauge",
+          "hex": "#A9B79B"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/g-pochette-sauge.svg",
+          "alt": "Pochette Sauge, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/g-pochette-sauge-detail.svg",
+          "alt": "Gros plan sur la matière : Cuir lisse"
+        }
+      ],
+      "available": true,
+      "order": 22,
+      "published": true
+    },
+    {
+      "id": "a-chapeau-paille",
+      "slug": "chapeau-paille",
+      "name": "Chapeau de paille",
+      "category": "accessory",
+      "collectionId": "c-lumiere",
+      "price": 140,
+      "description": "Le détail qui signe la silhouette.",
+      "material": "Paille naturelle tressée",
+      "care": "Ranger à plat, à l'abri de l'humidité.",
+      "sizes": [
+        "S/M",
+        "M/L"
+      ],
+      "colors": [
+        {
+          "name": "Paille",
+          "hex": "#D9C49A"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/a-chapeau-paille.svg",
+          "alt": "Chapeau de paille, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/a-chapeau-paille-detail.svg",
+          "alt": "Gros plan sur la matière : Paille naturelle tressée"
+        }
+      ],
+      "available": true,
+      "order": 23,
+      "published": true
+    },
+    {
+      "id": "a-foulard-azur",
+      "slug": "foulard-azur",
+      "name": "Foulard en soie Azur",
+      "category": "accessory",
+      "collectionId": "c-brume",
+      "price": 120,
+      "description": "Le détail qui signe la silhouette.",
+      "material": "Twill de soie",
+      "care": "Ranger à plat, à l'abri de l'humidité.",
+      "sizes": [
+        "Unique"
+      ],
+      "colors": [
+        {
+          "name": "Azur",
+          "hex": "#9DB6CF"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/a-foulard-azur.svg",
+          "alt": "Foulard en soie Azur, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/a-foulard-azur-detail.svg",
+          "alt": "Gros plan sur la matière : Twill de soie"
+        }
+      ],
+      "available": true,
+      "order": 24,
+      "published": true
+    },
+    {
+      "id": "a-lunettes-ecaille",
+      "slug": "lunettes-ecaille",
+      "name": "Lunettes Écaille",
+      "category": "accessory",
+      "collectionId": "c-terre",
+      "price": 190,
+      "description": "Le détail qui signe la silhouette.",
+      "material": "Acétate, verres catégorie 3",
+      "care": "Ranger à plat, à l'abri de l'humidité.",
+      "sizes": [
+        "Unique"
+      ],
+      "colors": [
+        {
+          "name": "Écaille",
+          "hex": "#6B4A33"
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/products/a-lunettes-ecaille.svg",
+          "alt": "Lunettes Écaille, présenté à plat sur fond crème"
+        },
+        {
+          "src": "/images/products/a-lunettes-ecaille-detail.svg",
+          "alt": "Gros plan sur la matière : Acétate, verres catégorie 3"
+        }
+      ],
+      "available": true,
+      "order": 25,
+      "published": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Mules en cuir Caramel">
+<defs><linearGradient id="f17" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#af7f60"/><stop offset="0.55" stop-color="#A87452"/><stop offset="1" stop-color="#946648"/></linearGradient><linearGradient id="f18" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#af7f60"/><stop offset="0.55" stop-color="#A87452"/><stop offset="1" stop-color="#946648"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <path d="M 70 300 Q 80 250 150 246 L 190 250 Q 196 290 186 316 L 80 316 Q 66 312 70 300 Z" fill="url(#f17)"/>
+      <path d="M 210 300 Q 220 250 290 246 L 330 250 Q 336 290 326 316 L 220 316 Q 206 312 210 300 Z" fill="url(#f18)"/>
+      <path d="M 80 316 L 190 316 M 220 316 L 330 316" stroke="#765139" stroke-width="6"/>
+</svg>

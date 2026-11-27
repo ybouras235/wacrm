@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Sac épaule Crème">
+<defs><linearGradient id="f23" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ece2cf"/><stop offset="0.55" stop-color="#EADFCB"/><stop offset="1" stop-color="#cec4b3"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <path d="M 120 220 Q 200 40 280 220" stroke="#bbb2a2" stroke-width="6" fill="none"/>
+      <path d="M 110 220 Q 200 200 290 220 L 282 360 Q 200 380 118 360 Z" fill="url(#f23)"/>
+      <path d="M 110 220 Q 200 200 290 220 L 286 272 Q 200 256 114 272 Z" fill="#d3c9b7"/>
+      <rect x="190" y="262" width="20" height="14" rx="3" fill="#C9A66B"/>
+</svg>
