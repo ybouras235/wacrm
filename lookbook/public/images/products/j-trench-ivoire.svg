@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Trench Ivoire">
+<defs><linearGradient id="f4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe8db"/><stop offset="0.55" stop-color="#EEE6D8"/><stop offset="1" stop-color="#d1cabe"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <path d="M 120 100 L 180 84 L 200 200 L 220 84 L 280 100 L 300 290 L 276 300 L 270 210 L 290 430 L 110 430 L 130 210 L 124 300 L 100 290 Z" fill="url(#f4)"/>
+      <path d="M 180 84 L 200 200 L 158 140 Z M 220 84 L 200 200 L 242 140 Z" fill="#d1cabe"/>
+      <path d="M 128 250 L 272 250 L 272 266 L 128 266 Z" fill="#dbd4c7"/>
+      <path d="M 200 200 L 200 430" stroke="#b3ada2" stroke-width="1.5"/>
+</svg>

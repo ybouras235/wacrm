@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Jupe midi Ivoire">
+<defs><linearGradient id="f14" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e9dd"/><stop offset="0.55" stop-color="#EFE7DA"/><stop offset="1" stop-color="#d2cbc0"/></linearGradient></defs>
+<rect width="400" height="500" fill="#F4EEE4"/>
+<ellipse cx="200" cy="462" rx="130" ry="10" fill="#3a2a21" opacity="0.06"/>
+
+      <path d="M 150 90 L 250 90 Q 280 250 310 430 Q 200 446 90 430 Q 120 250 150 90 Z" fill="url(#f14)"/>
+      <rect x="150" y="90" width="100" height="20" fill="#dcd5c9"/>
+      <path d="M 175 112 Q 160 270 140 430 M 200 112 L 200 438 M 225 112 Q 240 270 260 430" stroke="#bfb9ae" stroke-width="1.2" fill="none"/>
+</svg>
